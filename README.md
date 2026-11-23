@@ -11,15 +11,22 @@ composition for buildable Discourse.
 
 ## Stack contract
 
-- [Discourse stack on Wodby](https://wodby.com/stacks/discourse)
+- [Discourse (buildable) stack on Wodby](https://wodby.com/stacks/discourse-buildable)
 - [Browse Wodby application stacks](https://wodby.com/stacks)
-- [Discourse stack guide](https://wodby.com/docs/2.0/stacks/catalog/discourse/)
+- [Discourse (buildable) stack guide](https://wodby.com/docs/2.0/stacks/catalog/discourse-buildable/)
 - [Wodby stack documentation](https://wodby.com/docs/2.0/stacks/)
 - [Stack manifest reference](https://wodby.com/docs/2.0/stacks/template/)
 
+## Start from a boilerplate
+
+Use one of the compatible boilerplates exposed by this stack's services to
+start with Wodby CI build configuration:
+
+- [Vanilla Discourse](https://github.com/wodby/discourse-boilerplate)
+
 ## Service definitions
 
-- [Buildable Discourse service](https://github.com/wodby/service-discourse-buildable)
+- [Discourse (buildable) service](https://github.com/wodby/service-discourse-buildable)
 - [PostgreSQL service](https://github.com/wodby/service-postgres)
 - [Redis service](https://github.com/wodby/service-redis)
 - [OpenSMTPD service](https://github.com/wodby/service-opensmtpd)
